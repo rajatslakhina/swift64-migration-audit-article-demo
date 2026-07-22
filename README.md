@@ -1,6 +1,6 @@
 # MigrationAuditKit — strict-concurrency migration triage for iOS teams
 
-Companion demo for the article **"Swift 6.4 Isn't a Feature Release. It's Apple Telling You to Migrate Now."** (Article: link added after publish — see below.)
+Companion demo for the article **"Swift 6.4 Isn't a Feature Release. It's Apple Telling You to Migrate Now."** **Read the article: [https://medium.com/@er.rajatlakhina/swift-6-4-isnt-a-feature-release-it-s-apple-telling-you-to-migrate-now-af131e93ba26](https://medium.com/@er.rajatlakhina/swift-6-4-isnt-a-feature-release-it-s-apple-telling-you-to-migrate-now-af131e93ba26)**
 
 Swift 6.4's ergonomics refresh — targeted warning suppression, simplified `anyAppleOS` availability, unstructured-task error warnings, and safe stdlib types like SE-0527's `UniqueArray` — reads as one coordinated move: Apple lowering the cost of strict-concurrency adoption right as the iOS 26 SDK submission mandate makes it unavoidable. The lead-level question isn't *whether* to migrate; it's *how to sequence* a migration across a large codebase.
 
@@ -46,4 +46,4 @@ The scanner strips `//` and `/* */` comments before matching (preserving line nu
 
 ## Article
 
-Link added after publish. For the full argument — why 6.4's ergonomics bundle is a migration signal, and how to use debt-density scores to sequence a rollout — see the Medium article this repo accompanies.
+**[Swift 6.4 Isn't a Feature Release. It's Apple Telling You to Migrate Now.](https://medium.com/@er.rajatlakhina/swift-6-4-isnt-a-feature-release-it-s-apple-telling-you-to-migrate-now-af131e93ba26)** — for the full argument — why 6.4's ergonomics bundle is a migration signal, and how to use debt-density scores to sequence a rollout — see the Medium article this repo accompanies.
